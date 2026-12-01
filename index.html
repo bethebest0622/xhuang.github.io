@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="个人学术主页">
+  <meta name="theme-color" content="#f7f8fc">
+  <title>个人学术主页</title>
+  <link rel="stylesheet" href="./assets/style.css">
+  <script src="./profile.js" defer></script>
+  <script src="./assets/render.js" defer></script>
+</head>
+<body>
+  <a class="skip" href="#about">跳转到正文</a>
+  <header class="site-header">
+    <div class="shell header-content">
+      <a class="site-name" href="#about" id="site-name">个人主页</a>
+      <nav aria-label="主页导航" id="navigation"></nav>
+    </div>
+  </header>
+  <main class="shell">
+    <section class="intro" id="about" aria-labelledby="name">
+      <div class="identity">
+        <p class="affiliation" id="affiliation"></p>
+        <h1 id="name">你的姓名</h1>
+        <p class="role" id="role"></p>
+        <div class="biography" id="biography"></div>
+        <div class="profile-links" id="profile-links"></div>
+      </div>
+      <div class="portrait" id="portrait">
+        <div class="portrait-placeholder" id="portrait-placeholder" aria-hidden="true">个人照片</div>
+      </div>
+    </section>
+    <p class="load-error" id="load-error" hidden>请检查 profile.js 中的资料格式。</p>
+    <noscript><p>请启用 JavaScript 以查看主页内容。</p></noscript>
+    <div id="sections"></div>
+  </main>
+  <footer class="site-footer">
+    <div class="shell footer-content">
+      <span id="footer-name">个人主页</span>
+      <a href="#about">返回顶部</a>
+    </div>
+  </footer>
+</body>
+</html>
