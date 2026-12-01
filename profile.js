@@ -1,8 +1,8 @@
 // 把示例文字换成你的资料。未填写的字符串可设为 ""，不用的列表可设为 []。
 window.homepage = {
-  name: "你的姓名",
-  role: "你的职位或学习阶段",
-  affiliation: "学校 / 实验室 / 机构",
+  name: "Xinyu Huang",
+  role: "independent trader",
+  affiliation: "",
   photo: "", // 上传照片后填写，例如 "assets/profile.jpg"。
   bio: [
     "在这里介绍你的当前身份、所在机构和研究方向。",
